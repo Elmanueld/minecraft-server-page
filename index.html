@@ -15,6 +15,7 @@
     .mods{padding:0 0 64px}.mods-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mod-card{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,#111c28,#0d1822)}.mod-card h3{margin:0;font-size:18px}.mod-card p{margin:6px 0 0;color:var(--muted);font-size:13px}.mod-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}.version{flex:0 0 auto;padding:7px 10px;border:1px solid #2c6570;border-radius:999px;background:#10323a;color:#aafaff;font:700 12px ui-monospace,Consolas,monospace;white-space:nowrap}.mod-download{min-height:40px;padding:0 14px;font-size:13px}
     .texture-pack{padding:0 0 64px}.texture-pack-card{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,#171326,#101b27)}.texture-pack-card p{margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.5}
       @media(max-width:720px){.hero{padding:52px 0 38px}.grid,.mods-grid{grid-template-columns:1fr;gap:14px}.gallery-head{display:block}.gallery-head p{margin-top:8px}.texture-pack-card{align-items:flex-start;flex-direction:column}.wrap{width:min(100% - 24px,560px)}}
+    .occult-guide{padding:0 0 64px}.occult-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.occult-card{border:1px solid var(--line);border-radius:13px;background:linear-gradient(135deg,#191728,#101b27);padding:20px}.occult-card h3{margin:0 0 12px;font-size:21px}.occult-card p,.occult-card li,.occult-rules li{color:var(--ice);line-height:1.55}.occult-card figure{display:flex;align-items:center;gap:18px;margin:0;flex-wrap:wrap}.occult-card figure img{width:180px;max-width:100%;image-rendering:pixelated;border:1px solid #40505c;border-radius:5px}.occult-card figcaption{flex:1;min-width:170px;font-size:14px}.occult-rules{margin-top:16px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.occult-rules h3{margin:0}.occult-rules ul{margin-bottom:0;padding-left:20px}@media(max-width:720px){.occult-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -42,6 +43,36 @@
         <a class="slide" href="assets/slides/slide-06.png" target="_blank" rel="noopener"><img src="assets/slides/slide-06.png" alt="Grappling Hook: receta y uso" loading="lazy"><div class="caption"><span>Grappling Hook</span><span>06 / 06 ↗</span></div></a>
       </div>
     </section>
+    <div class="occult-guide" aria-labelledby="occult-title">
+      <div class="gallery-head"><h2 id="occult-title">Mesa de ocultismo y Tótem de recuperación</h2><p>Recetas y reglas del servidor.</p></div>
+      <div class="occult-grid">
+        <article class="occult-card">
+          <h3>Mesa de ocultismo</h3>
+          <figure>
+            <img src="assets/occult/recipe-table.png" alt="Receta de la mesa: calaveras en las esquinas, velas blancas arriba y abajo, mesas de encantamientos a los lados y mesa de crafteo en el centro.">
+            <figcaption>Fabrícala en una mesa de crafteo normal con 4 calaveras de esqueleto wither, 2 velas blancas, 2 mesas de encantamientos y 1 mesa de crafteo. Las velas deben ser blancas.</figcaption>
+          </figure>
+          <p>Colócala con clic derecho y vuelve a hacer clic para abrirla. La mesa no tiene cooldown.</p>
+        </article>
+        <article class="occult-card">
+          <h3><img src="assets/occult/recovery-totem.png" alt="" style="width:28px;height:28px;image-rendering:pixelated;vertical-align:middle"> Tótem de recuperación</h3>
+          <figure>
+            <img src="assets/occult/recipe-totem.png" alt="Receta del tótem: libros con Maldición de ligamiento en las esquinas, tótems de la inmortalidad en los lados y pizarra de almas cincelada en el centro.">
+            <figcaption>En la mesa de ocultismo coloca 4 libros encantados con Maldición de ligamiento en las esquinas, 4 tótems de la inmortalidad en los lados y 1 pizarra de almas cincelada en el centro.</figcaption>
+          </figure>
+          <p>Al completar el patrón comienza el ritual. Los ingredientes chocan contra el bloque de almas y el tótem cae sobre la mesa.</p>
+        </article>
+      </div>
+      <div class="occult-rules">
+        <h3>Reglas del Tótem de recuperación</h3>
+        <ul>
+          <li>Si mueres con el tótem en el inventario, conservas tus objetos y se consume un tótem.</li>
+          <li>Al activarse se muestra su animación y se anuncia la muerte en el chat.</li>
+          <li>Solo su fabricación tiene una espera de 1 hora real por jugador. Si intentas repetirla antes, verás el tiempo restante.</li>
+          <li>El tótem lleva Maldición de ligamiento y solo se fabrica en la mesa de ocultismo.</li>
+        </ul>
+      </div>
+    </div>
     <section id="texturas" class="texture-pack" aria-labelledby="texture-title">
       <div class="gallery-head"><h2 id="texture-title">Navi-Panas-Pack</h2><p>El paquete del servidor incluye emojis personalizados y el marco visual del sidebar de muertes.</p></div>
       <div class="texture-pack-card"><div><strong>Navi-Panas-Pack · Minecraft Java 26.4</strong><p>Texturas de Rituals, glifos de emojis y detalles gráficos para el sidebar Navi-Panas.</p></div><a class="button pack" href="downloads/Navi-Panas-Pack.zip" download>Descargar Navi-Panas-Pack</a></div>
