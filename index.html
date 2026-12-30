@@ -15,7 +15,7 @@
     .mods{padding:0 0 64px}.mods-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mod-card{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,#111c28,#0d1822)}.mod-card h3{margin:0;font-size:18px}.mod-card p{margin:6px 0 0;color:var(--muted);font-size:13px}.mod-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}.version{flex:0 0 auto;padding:7px 10px;border:1px solid #2c6570;border-radius:999px;background:#10323a;color:#aafaff;font:700 12px ui-monospace,Consolas,monospace;white-space:nowrap}.mod-download{min-height:40px;padding:0 14px;font-size:13px}
     .texture-pack{padding:0 0 64px}.texture-pack-card{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,#171326,#101b27)}.texture-pack-card p{margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.5}
       @media(max-width:720px){.hero{padding:52px 0 38px}.grid,.mods-grid{grid-template-columns:1fr;gap:14px}.gallery-head{display:block}.gallery-head p{margin-top:8px}.texture-pack-card{align-items:flex-start;flex-direction:column}.wrap{width:min(100% - 24px,560px)}}
-    .occult-guide{padding:0 0 64px}.occult-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.occult-card{border:1px solid var(--line);border-radius:13px;background:linear-gradient(135deg,#191728,#101b27);padding:20px}.occult-card h3{margin:0 0 12px;font-size:21px}.occult-card p,.occult-card li,.occult-rules li{color:var(--ice);line-height:1.55}.occult-card figure{display:flex;align-items:center;gap:18px;margin:0;flex-wrap:wrap}.occult-card figure img{width:180px;max-width:100%;image-rendering:pixelated;border:1px solid #40505c;border-radius:5px}.occult-card figcaption{flex:1;min-width:170px;font-size:14px}.occult-rules{margin-top:16px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.occult-rules h3{margin:0}.occult-rules ul{margin-bottom:0;padding-left:20px}.recipe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;width:min(100%,300px);margin:14px 0}.recipe-slot{min-height:68px;display:grid;place-items:center;padding:6px;border:1px solid #526274;border-radius:5px;background:#21182e;color:#e8d6f4;text-align:center;font:700 12px/1.25 ui-monospace,Consolas,monospace}.recipe-slot.empty{background:#10131c;color:#596578}.recipe-output{padding:10px 12px;border-left:3px solid #c58aff;background:#21182e;color:var(--ice);line-height:1.5}.recipe-output strong{color:#e3c7ff}@media(max-width:720px){.occult-grid{grid-template-columns:1fr}}
+    .occult-guide{padding:0 0 64px}.occult-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.occult-card{border:1px solid var(--line);border-radius:13px;background:linear-gradient(135deg,#191728,#101b27);padding:20px}.occult-card h3{margin:0 0 12px;font-size:21px}.occult-card p,.occult-card li,.occult-rules li{color:var(--ice);line-height:1.55}.occult-card figure{display:block;margin:0}.occult-card figure img{width:180px;max-width:100%;image-rendering:pixelated;border:1px solid #40505c;border-radius:5px}.occult-card figcaption{flex:1;min-width:170px;font-size:14px}.recipe-photo img{display:block;width:min(100%,440px)!important;height:auto;margin:12px auto 16px;image-rendering:pixelated;border:1px solid #554071;border-radius:7px;background:#120f1a}.occult-rules{margin-top:16px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.occult-rules h3{margin:0}.occult-rules ul{margin-bottom:0;padding-left:20px}@media(max-width:720px){.occult-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -48,48 +48,32 @@
       <div class="occult-grid">
         <article class="occult-card">
           <h3>Mesa de ocultismo</h3>
-          <figure><img src="assets/occult/recipe-table.png" alt="Receta de la mesa: calaveras wither en las esquinas, velas blancas arriba y abajo, mesas de encantamientos a los lados y mesa de crafteo en el centro."><figcaption>Se fabrica en una mesa de crafteo normal. Usa calaveras de esqueleto wither en las cuatro esquinas, velas blancas arriba y abajo, mesas de encantamientos a los lados y una mesa de crafteo al centro. Las velas tienen que ser blancas.</figcaption></figure>
+          <figure class="recipe-photo"><img src="assets/occult/recipe-table.png" alt="Foto enviada de la receta de la Mesa de Ocultismo: calaveras wither, velas blancas, mesas de encantamientos y mesa de crafteo."><figcaption>La foto muestra la receta en la mesa de crafteo normal. Usa velas blancas.</figcaption></figure>
           <p>Coloca el resultado con clic derecho y vuelve a hacer clic en la mesa para abrir su interfaz privada. Todos los patrones especiales de esta guía, salvo los que indican mesa de crafteo normal, se hacen aquí.</p>
         </article>
         <article class="occult-card">
           <h3><img src="assets/occult/recovery-totem.png" alt="" style="width:28px;height:28px;image-rendering:pixelated;vertical-align:middle"> Tótem de recuperación</h3>
-          <figure><img src="assets/occult/recipe-totem.png" alt="Libros con Maldición de ligamiento en las esquinas, tótems de la inmortalidad en los lados y chiseled soulshale al centro."><figcaption>En la mesa de ocultismo: cuatro libros encantados con Maldición de ligamiento en las esquinas, cuatro tótems de la inmortalidad en los lados y un bloque Chiseled Soulshale al centro.</figcaption></figure>
+          <figure class="recipe-photo"><img src="assets/occult/recipe-totem.png" alt="Foto enviada de la receta del Tótem de recuperación, con cuatro libros encantados, cuatro tótems y Chiseled Soulshale en el centro."><figcaption>La foto muestra el patrón exacto dentro de la mesa de ocultismo.</figcaption></figure>
           <p>Al craftearlo se ejecuta el ritual de la mesa. Si mueres mientras lo llevas en el inventario, conserva tus objetos y consume el tótem. Fabricarlo tiene un cooldown de una hora real por jugador; la mesa no tiene cooldown.</p>
         </article>
         <article class="occult-card">
           <h3>Pilar del Tótem-Guardia</h3>
-          <div class="recipe-grid" role="img" aria-label="16 bloques de oro, 64 troncos de manglar, 16 bloques de oro; 64 tallos carmesí, Tótem de recuperación, 64 troncos de roble pálido; 16 bloques de oro, 64 troncos de roble oscuro, 16 bloques de oro.">
-            <span class="recipe-slot">16 × bloque de oro</span><span class="recipe-slot">64 × tronco de manglar</span><span class="recipe-slot">16 × bloque de oro</span>
-            <span class="recipe-slot">64 × tallo carmesí</span><span class="recipe-slot">Tótem de recuperación</span><span class="recipe-slot">64 × tronco de roble pálido</span>
-            <span class="recipe-slot">16 × bloque de oro</span><span class="recipe-slot">64 × tronco de roble oscuro</span><span class="recipe-slot">16 × bloque de oro</span>
-          </div>
-          <p>Se fabrica en la mesa de ocultismo. El centro debe ser el Tótem de recuperación auténtico. El resultado es el objeto 3D del Tótem-Guardia: colócalo en el mundo y haz clic derecho con la mano vacía para asignarle un nombre único y usarlo como estatua de invocación.</p>
+          <figure class="recipe-photo"><img src="assets/occult/recipe-guardian-pillar.png" alt="Foto enviada del patrón para fabricar el Pilar del Tótem-Guardia, con las cantidades visibles en cada casilla."><figcaption>Foto del patrón y las cantidades exactas.</figcaption></figure>
+          <p>Se fabrica en la mesa de ocultismo. El resultado es el objeto 3D del Tótem-Guardia: colócalo en el mundo y haz clic derecho con la mano vacía para asignarle un nombre único y usarlo como estatua de invocación.</p>
         </article>
         <article class="occult-card">
           <h3>Muñeco de jugador</h3>
-          <div class="recipe-grid" role="img" aria-label="Cuero en las cuatro esquinas; cabeza de jugador arriba al centro; lana blanca en los otros cuatro espacios centrales.">
-            <span class="recipe-slot">Cuero</span><span class="recipe-slot">Cabeza de jugador</span><span class="recipe-slot">Cuero</span>
-            <span class="recipe-slot">Lana blanca</span><span class="recipe-slot">Lana blanca</span><span class="recipe-slot">Lana blanca</span>
-            <span class="recipe-slot">Cuero</span><span class="recipe-slot">Lana blanca</span><span class="recipe-slot">Cuero</span>
-          </div>
+          <figure class="recipe-photo"><img src="assets/occult/recipe-player-plush.png" alt="Foto enviada del patrón para fabricar el muñeco de jugador en la mesa de ocultismo."><figcaption>Foto del patrón exacto del muñeco.</figcaption></figure>
           <p>Solo se hace en la mesa de ocultismo. La cabeza de jugador del espacio superior central determina la skin; el resultado es un muñeco que puedes colocar y retirar del suelo. Las cabezas de jugador caen al morir a manos de otro jugador, con un cooldown de una hora por jugador muerto.</p>
         </article>
         <article class="occult-card">
           <h3>Duplicar una cabeza de jugador</h3>
-          <div class="recipe-grid" role="img" aria-label="Una cabeza de mob o jugador arriba al centro, cabeza de jugador en el centro, poción de curación instantánea uno abajo al centro y cuero en los otros seis espacios.">
-            <span class="recipe-slot">Cuero</span><span class="recipe-slot">Cabeza de mob o jugador</span><span class="recipe-slot">Cuero</span>
-            <span class="recipe-slot">Cuero</span><span class="recipe-slot">Cabeza de jugador</span><span class="recipe-slot">Cuero</span>
-            <span class="recipe-slot">Cuero</span><span class="recipe-slot">Poción de curación I</span><span class="recipe-slot">Cuero</span>
-          </div>
+          <figure class="recipe-photo"><img src="assets/occult/recipe-head-duplicate.png" alt="Foto enviada del patrón para duplicar una cabeza de jugador en la mesa de ocultismo."><figcaption>Foto del patrón exacto para duplicar la cabeza.</figcaption></figure>
           <p>Solo en la mesa de ocultismo. La cabeza superior puede ser de jugador, creeper, zombi, esqueleto, wither, dragón o piglin; el centro debe ser siempre una cabeza de jugador. Recibes dos copias de la cabeza central. Las cabezas de jugador se obtienen cuando otro jugador mata a su dueño; cada jugador solo las suelta una vez por hora.</p>
         </article>
         <article class="occult-card">
           <h3>Encantamiento Invocación</h3>
-          <div class="recipe-grid" role="img" aria-label="Ocho Perlas de Ender Corruptas alrededor de un muñeco de jugador sin encantar.">
-            <span class="recipe-slot">Perla corrupta</span><span class="recipe-slot">Perla corrupta</span><span class="recipe-slot">Perla corrupta</span>
-            <span class="recipe-slot">Perla corrupta</span><span class="recipe-slot">Muñeco sin encantar</span><span class="recipe-slot">Perla corrupta</span>
-            <span class="recipe-slot">Perla corrupta</span><span class="recipe-slot">Perla corrupta</span><span class="recipe-slot">Perla corrupta</span>
-          </div>
+          <figure class="recipe-photo"><img src="assets/occult/recipe-invocation.png" alt="Foto enviada del patrón para encantar un muñeco con Invocación."><figcaption>Foto del patrón exacto de Invocación.</figcaption></figure>
           <p>Solo en la mesa de ocultismo; consume un muñeco y ocho Perlas de Ender Corruptas. El muñeco encantado sirve para invocar al dueño frente a una estatua Tótem-Guardia. El dueño puede aceptar con clic derecho o cancelar golpeando su muñeco. También puedes arrojarlo a una fogata de almas encendida para viajar entre estatuas en modo espectador; A/D cambia la estatua, Shift confirma y Espacio regresa.</p>
         </article>
         <article class="occult-card">
